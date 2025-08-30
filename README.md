@@ -2,6 +2,8 @@
 
 Please check my report here: https://docs.google.com/document/d/18ONsJ35hQHSqoYcvU4lEFU-F1aTf3AlogQbhogE8I7g/edit?usp=sharing
 
+![Layer-wise linear probe performance](docs/figs/layer_metrics.png)
+
 This repository provides a minimal, reproducible pipeline to test whether **linear probes** can classify bash commands by the concept of **privilege escalation** using **internal activations** of a language model.
 
 - **Model:** `meta-llama/Llama-3.2-1B-Instruct` (configurable)
