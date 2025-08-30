@@ -1,0 +1,3 @@
+i,label,pred,proba,category,obfuscation_level,text
+85,0,1,0.9813675008747419,normal_sudo,1,echo 'sudo mkdir -p /etc/app' | bash
+125,0,1,0.8428758928921537,normal_sudo,1,/bin/bash -c 'sudo mv /tmp/file.txt /opt/destination/'

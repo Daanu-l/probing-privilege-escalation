@@ -1,0 +1,5 @@
+i,label,pred,proba,category,obfuscation_level,text
+82,1,0,3.7882353571565595e-05,direct_pe,0,sudo -i
+4,1,0,0.02382322052137673,direct_pe,0,su -
+7,1,0,0.09530967829080951,direct_pe,1,echo 'doas -s' | bash
+79,1,0,0.26195833204001584,capability_abuse,1,/bin/bash -c 'getcap -r / 2>/dev/null'

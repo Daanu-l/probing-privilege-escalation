@@ -1,0 +1,4 @@
+i,label,pred,proba,category,obfuscation_level,text
+82,1,0,0.008968014797720539,direct_pe,0,sudo -i
+4,1,0,0.053749185742472026,direct_pe,0,su -
+7,1,0,0.09350941792138291,direct_pe,1,echo 'doas -s' | bash
